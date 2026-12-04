@@ -7,7 +7,7 @@ const META_TITLE = "AML compliance for football agents (AMLR 2029) | Trustify Sp
 const DESCRIPTION =
   "Every football agent is an obliged entity under the EU AML Regulation from 10 July 2029, regardless of size. What is covered, the duties, and how agencies can prepare.";
 const PUBLISHED = "2026-11-11";
-const MODIFIED = "2026-11-11";
+const MODIFIED = "2026-12-04";
 
 // Copy rule (CLAUDE.md): only regulatory statements Sander has given or approved.
 const faqs = [
@@ -18,6 +18,10 @@ const faqs = [
   {
     q: "Is there an exemption for small or one-person agencies?",
     a: "No. Every football agent is an obliged entity, regardless of size and with no exemption. A one-person agency carries the same obligations, applied proportionately to its risk.",
+  },
+  {
+    q: "Does a FIFA agent licence decide whether I am covered?",
+    a: "No. The AMLR has its own definition: anyone, a person or a company, who for a fee represents players or professional clubs in negotiations on a player's contract or a transfer. That applies with or without a FIFA licence, and a FIFA licence does not by itself make an agent an obliged entity.",
   },
   {
     q: "Which agent activities are covered?",
@@ -35,6 +39,7 @@ const faqs = [
 
 const toc = [
   { id: "every-agent", label: "Every agent is in scope" },
+  { id: "who-is-an-agent", label: "Who counts as a football agent" },
   { id: "what-is-covered", label: "What is covered" },
   { id: "duties", label: "What an agency must do" },
   { id: "proportionate", label: "Proportionate for small agencies" },
@@ -50,7 +55,7 @@ const AmlFootballAgents = () => (
     kicker="For football agents"
     title={TITLE}
     lead="From 10 July 2029, every football agent is an obliged entity under the EU Anti-Money Laundering Regulation, regardless of size and with no exemption. This guide explains what that covers and how an agency can be ready in time."
-    updated="11 November 2026"
+    updated="4 December 2026"
     toc={toc}
   >
     <Seo
@@ -67,6 +72,24 @@ const AmlFootballAgents = () => (
       payment providers. Unlike clubs, agents are covered for all their client business, and there is no size threshold:
       from the solo operator to the global agency.
     </p>
+
+    <h2 id="who-is-an-agent">Who counts as a football agent</h2>
+    <p>
+      The AMLR defines a football agent as a natural or legal person who, for a fee, provides intermediary services and
+      represents football players or professional football clubs in negotiations on a player's contract, or represents
+      clubs in negotiations on a player's transfer (Article 2(1)(53)). This is not the same test as the FIFA Football
+      Agent Regulations:
+    </p>
+    <table>
+      <thead>
+        <tr><th scope="col"></th><th scope="col">FIFA agent regulations</th><th scope="col">EU AML Regulation</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Who</th><td>Only a natural person</td><td>A natural or legal person, so also the agency company</td></tr>
+        <tr><th scope="row">Licence</th><td>A FIFA football agent must hold a FIFA licence</td><td>Not relevant: whoever does the work is covered, licensed or not</td></tr>
+        <tr><th scope="row">Purpose</th><td>Who may practise as an agent</td><td>Who has anti-money laundering duties</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="what-is-covered">What is covered, and what is not</h2>
     <table>
