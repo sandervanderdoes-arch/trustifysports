@@ -86,7 +86,7 @@ const AmlFootballAgents = () => (
       </thead>
       <tbody>
         <tr><th scope="row">Who</th><td>Only a natural person</td><td>A natural or legal person, so also the agency company</td></tr>
-        <tr><th scope="row">Licence</th><td>A FIFA football agent must hold a FIFA licence</td><td>Not relevant: whoever does the work is covered, licensed or not</td></tr>
+        <tr><th scope="row">Licence</th><td>Required to do the work</td><td>Not relevant: whoever does the work is covered, licensed or not</td></tr>
         <tr><th scope="row">Purpose</th><td>Who may practise as an agent</td><td>Who has anti-money laundering duties</td></tr>
       </tbody>
     </table>
