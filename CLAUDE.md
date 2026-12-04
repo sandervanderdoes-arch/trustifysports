@@ -50,6 +50,25 @@ Supabase secrets only.
 - Check pages locally with `npm run build` and a static server that serves `/route` from
   `route.html` (as GitHub Pages does); `npx vite preview` does not.
 
+## Weekly update (Sunday evening, scheduled task)
+
+A scheduled task runs every Sunday evening in the "Trustify Sports" cloud environment and works
+in two lanes:
+
+- **Automatic lane (pushed to `main`):** regulatory status updates on the guide pages, taken
+  only from official primary sources opened and read in that run (EUR-Lex, AMLA, the European
+  Commission, the EBA), each with a source link on the page. Examples: a standard adopted or
+  published, a consultation opened or closed, a date confirmed. Never anything that conflicts
+  with the regulatory facts under Copy rules, never claims about Trustify, never secondary
+  sources (news, law-firm blogs, vendors). Anything uncertain goes to the review lane.
+- **Review lane (pull request, Sander approves):** anything taken from Sander's own documents,
+  presentations or working sessions, and any regulatory change that would alter the facts
+  under Copy rules. One pull request per week on a branch `weekly/YYYY-MM-DD`, listing every
+  change with its source. Nothing confidential: no clients, prospects, investors, prices,
+  financials, people's personal details, unannounced partners or markets, or internal plans.
+
+A week with nothing new changes nothing. Every change follows "Before every push to `main`".
+
 ## Contact form
 
 `src/components/Contact.tsx` posts to the Supabase Edge Function
