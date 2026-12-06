@@ -7,7 +7,7 @@ const META_TITLE = "AML & KYC compliance for football clubs | Trustify Sports";
 const DESCRIPTION =
   "Professional football clubs are obliged entities under the EU AML Regulation from 10 July 2029. Which transactions are covered, the KYC checks per counterparty, and how to prepare.";
 const PUBLISHED = "2026-11-11";
-const MODIFIED = "2026-11-11";
+const MODIFIED = "2026-12-06";
 
 // Copy rule (CLAUDE.md): only regulatory statements Sander has given or approved.
 const faqs = [
@@ -40,6 +40,7 @@ const faqs = [
 const toc = [
   { id: "in-scope", label: "Which transactions are covered" },
   { id: "kyc-per-counterparty", label: "KYC per counterparty" },
+  { id: "transfer-example", label: "Example: an incoming transfer" },
   { id: "out-of-scope", label: "What is out of scope" },
   { id: "what-supervisors-ask", label: "What supervisors and banks will ask" },
   { id: "exemption", label: "Can smaller clubs be exempted?" },
@@ -54,7 +55,7 @@ const AmlFootballClubs = () => (
     kicker="For football clubs"
     title={TITLE}
     lead="From 10 July 2029, professional football clubs are obliged entities under the EU Anti-Money Laundering Regulation (AMLR) for four types of transaction. Here is what that means for your investors, sponsors, intermediaries and transfers, and what your supervisor will expect to see."
-    updated="11 November 2026"
+    updated="6 December 2026"
     toc={toc}
   >
     <Seo
@@ -98,6 +99,29 @@ const AmlFootballClubs = () => (
       High-risk relationships need enhanced due diligence, and suspicious transactions must be reported to the national
       Financial Intelligence Unit (FIU). The full list of duties is in our{" "}
       <a href="/amlr-football-guide#six-duties">guide to the AMLR for football</a>.
+    </p>
+
+    <h2 id="transfer-example">Example: an incoming transfer</h2>
+    <p>
+      A club signs a player from a foreign club, through an agent. The parties behind that one deal quickly add up to
+      five to ten: the selling club and its owners, the agent and the agency's owners, the player, the accounts the
+      money moves through, and any third parties. The checks apply to each of them, and the information rarely arrives
+      by itself: the club has to ask for it and follow it up.
+    </p>
+    <table>
+      <thead>
+        <tr><th scope="col">From</th><th scope="col">What the club asks for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>The selling club</td><td>A trade-register extract, its owners of 25% or more with proof of identity, its directors and authorised signatories with proof of identity, the transfer agreement and payment schedule, and a bank account in the club's own name.</td></tr>
+        <tr><td>The agent</td><td>Proof of identity and licence, the owners of the agency with proof of identity, the contract and commission agreement, and a bank account in the agent's own name.</td></tr>
+      </tbody>
+    </table>
+    <p>
+      From there the steps are the same for every party: collect the information; check identity, owners, sanctions and
+      PEP status; cross-check the bank account, the commission and any third parties; assess the risk and approve
+      before the deal is signed; record every decision and monitor each payment; and report anything unusual to the
+      national FIU. Who does what (legal, compliance, finance, the board) differs from club to club.
     </p>
 
     <h2 id="out-of-scope">What is out of scope</h2>
