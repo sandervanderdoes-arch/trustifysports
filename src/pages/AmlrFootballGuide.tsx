@@ -7,7 +7,7 @@ const META_TITLE = "EU AML Regulation for football: 2029 guide for clubs and age
 const DESCRIPTION =
   "What the EU Anti-Money Laundering Regulation (AMLR) means for football clubs and agents from 10 July 2029: scope, the six duties, supervision, timeline and how to prepare.";
 const PUBLISHED = "2026-11-11";
-const MODIFIED = "2026-12-04";
+const MODIFIED = "2026-12-06";
 
 // Copy rule (CLAUDE.md): only regulatory statements Sander has given or approved.
 const faqs = [
@@ -64,7 +64,7 @@ const AmlrFootballGuide = () => (
     kicker="Guide · EU AML Regulation"
     title={TITLE}
     lead="From 10 July 2029, professional football clubs and football agents become obliged entities under the EU Anti-Money Laundering Regulation. This guide explains who is covered, what you must prove to a supervisor, and how to be ready in time."
-    updated="4 December 2026"
+    updated="6 December 2026"
     toc={toc}
   >
     <Seo
@@ -165,7 +165,7 @@ const AmlrFootballGuide = () => (
       <tbody>
         <tr><th scope="row">June 2024</th><td>The EU AML package, including the AMLR, is published.</td></tr>
         <tr><th scope="row">July 2025</th><td>AMLA becomes operational in Frankfurt.</td></tr>
-        <tr><th scope="row">2026</th><td>AMLA works on the technical standards. In October 2026 it sent its final draft standards on customer due diligence to the European Commission, and it has consulted on how supervisors will rate the risk of clubs and agents. On 27 November 2026 it published the <a href="https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en" target="_blank" rel="noopener">final report on its guidelines on ongoing monitoring</a> of a business relationship, which will apply to football clubs and football agents from 10 July 2029. On 26 November 2026 it opened a <a href="https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en" target="_blank" rel="noopener">consultation on outsourcing and reliance on another obliged entity's due diligence</a>, open until 26 February 2027.</td></tr>
+        <tr><th scope="row">2026</th><td>AMLA works on the technical standards. In October 2026 it sent its final draft standards on customer due diligence to the European Commission, and it has consulted on how supervisors will rate the risk of clubs and agents. On 27 November 2026 it published the <a href="https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en" target="_blank" rel="noopener">final report on its guidelines on ongoing monitoring</a> of a business relationship, which will apply to football clubs and football agents from 10 July 2029. On 26 November 2026 it opened a <a href="https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en" target="_blank" rel="noopener">consultation on outsourcing and reliance on another obliged entity's due diligence</a>, open until 26 February 2027. On 30 November 2026 it sent the Commission its <a href="https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en" target="_blank" rel="noopener">final draft standards on a common EU format for reporting suspicions</a> to Financial Intelligence Units, with simplified formats for non-financial obliged entities such as football clubs and agents. On 2 December 2026 it published its <a href="https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en" target="_blank" rel="noopener">final guidelines on the business-wide risk assessment</a>, which apply to football clubs and football agents from 10 July 2029.</td></tr>
         <tr><th scope="row">10 July 2027</th><td>The AMLR applies to banks, funds, payment providers and other existing obliged entities, and new beneficial-ownership rules take effect. Expect due-diligence questions from the banks that finance you.</td></tr>
         <tr><th scope="row">2028 (recommended)</th><td>Map your processes, configure your system and test it on past deals.</td></tr>
         <tr><th scope="row">January 2029 (recommended)</th><td>Run the system alongside your current processes, so your first assessed year is fully on record.</td></tr>
@@ -207,6 +207,8 @@ const AmlrFootballGuide = () => (
       <li><a href="https://www.amla.europa.eu/" target="_blank" rel="noopener">EU Anti-Money Laundering Authority (AMLA)</a></li>
       <li><a href="https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en" target="_blank" rel="noopener">AMLA, Final Report: Guidelines on ongoing monitoring of a business relationship under Article 26(5) AMLR (27 November 2026)</a></li>
       <li><a href="https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en" target="_blank" rel="noopener">AMLA, Consultation on draft guidelines on outsourcing, reliance and third-party arrangements (26 November 2026 to 26 February 2027)</a></li>
+      <li><a href="https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en" target="_blank" rel="noopener">AMLA, Press release: AMLA finalises standards for a common EU format for reporting suspicions (30 November 2026)</a></li>
+      <li><a href="https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en" target="_blank" rel="noopener">AMLA, Final Report: Guidelines on the business-wide risk assessment under Article 10(4) AMLR (published 2 December 2026)</a></li>
     </ul>
   </GuideLayout>
 );
