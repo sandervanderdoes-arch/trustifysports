@@ -7,7 +7,7 @@ const META_TITLE = "AML compliance for football agents (AMLR 2029) | Trustify Sp
 const DESCRIPTION =
   "Every football agent is an obliged entity under the EU AML Regulation from 10 July 2029, regardless of size. What is covered, the duties, and how agencies can prepare.";
 const PUBLISHED = "2026-11-11";
-const MODIFIED = "2026-12-04";
+const MODIFIED = "2026-12-20";
 
 // Copy rule (CLAUDE.md): only regulatory statements Sander has given or approved.
 const faqs = [
@@ -26,6 +26,14 @@ const faqs = [
   {
     q: "Which agent activities are covered?",
     a: "All client business: representation contracts and mandates, commissions, transfers and sub-agent arrangements, whoever pays the fee. Running the agency itself, scouting before a mandate, the agent's own media income and personal transactions are outside the scope.",
+  },
+  {
+    q: "Do free transfers and loans count?",
+    a: "Yes. Negotiating a player's employment contract for a fee is agent activity under the AMLR, with or without a transfer fee, and a loan is a temporary transfer between two clubs. The usual checks apply: your client in full, and the other club identified and screened, including its owners.",
+  },
+  {
+    q: "What about deals closed before July 2029 with commission paid in instalments afterwards?",
+    a: "Deals fully completed and paid before 10 July 2029 do not need to be reopened. Active client relationships fall under the rules from that date, so they need a file, starting with the highest-risk ones, and instalments still to come are monitored from 10 July 2029.",
   },
   {
     q: "Who supervises football agents for AML?",
@@ -55,7 +63,7 @@ const AmlFootballAgents = () => (
     kicker="For football agents"
     title={TITLE}
     lead="From 10 July 2029, every football agent is an obliged entity under the EU Anti-Money Laundering Regulation, regardless of size and with no exemption. This guide explains what that covers and how an agency can be ready in time."
-    updated="4 December 2026"
+    updated="20 December 2026"
     toc={toc}
   >
     <Seo
