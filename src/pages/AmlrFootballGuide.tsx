@@ -7,7 +7,7 @@ const META_TITLE = "EU AML Regulation for football: 2029 guide for clubs and age
 const DESCRIPTION =
   "What the EU Anti-Money Laundering Regulation (AMLR) means for football clubs and agents from 10 July 2029: scope, the six duties, supervision, timeline and how to prepare.";
 const PUBLISHED = "2026-11-11";
-const MODIFIED = "2026-12-20";
+const MODIFIED = "2026-12-27";
 
 // Copy rule (CLAUDE.md): only regulatory statements Sander has given or approved.
 const faqs = [
@@ -40,6 +40,14 @@ const faqs = [
     a: "National supervisors can impose sanctions. Fines for serious breaches can reach €1 million or more, alongside reputational damage.",
   },
   {
+    q: "What happens if the checks cannot be completed?",
+    a: "The deal cannot go ahead. Under Article 21 of the regulation, a club or agent that cannot complete customer due diligence must not carry out the transaction or start the business relationship, must end an existing relationship, and must consider reporting to its national Financial Intelligence Unit (FIU).",
+  },
+  {
+    q: "How long must clubs and agents keep their records?",
+    a: "Five years, under Article 77 of the regulation. The period runs from the end of the business relationship, from the date of a one-off transaction, or from the date a relationship or transaction was refused. Authorities can require longer retention in individual cases, by up to five more years.",
+  },
+  {
     q: "Who files a suspicious-transaction report?",
     a: "The club or agent itself, with its national Financial Intelligence Unit (FIU). Trustify Sports prepares the file and the report, but never files on a client's behalf.",
   },
@@ -64,7 +72,7 @@ const AmlrFootballGuide = () => (
     kicker="Guide · EU AML Regulation"
     title={TITLE}
     lead="From 10 July 2029, professional football clubs and football agents become obliged entities under the EU Anti-Money Laundering Regulation. This guide explains who is covered, what you must prove to a supervisor, and how to be ready in time."
-    updated="20 December 2026"
+    updated="27 December 2026"
     toc={toc}
   >
     <Seo
